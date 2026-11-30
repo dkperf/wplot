@@ -1,0 +1,22 @@
+
+Ver 1.35
+
+  Added "Export as Image" as File menu option
+
+  Printing has been improved.
+
+  Changed grid Y labeling  to orient around 0 and "fixed grid" menu option for previous labeling.
+
+  Added LF ( lock font ) button to keep the font sizes at the current size as the screen is zoomed.
+
+  Misc changes fixes for command line parameters.
+   
+  Added "stack" option  for bars command.
+ 
+  Add :g to lt options ( significant digits ).
+
+  For "bars" use sizecolumn as the base of the bar instead of zero
+
+  Loosed zoom restrictions so now screen can zoom beyond plot min/max borders.
+
+  Of course many little bug fixes.

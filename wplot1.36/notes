@@ -1,0 +1,5 @@
+Version 1.36
+
+Fix for label size on window size change.
+Little tweaks to speed up UI.
+Faster draws for Millions of dots.

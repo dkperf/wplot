@@ -4,8 +4,8 @@ Windows ploting (wplot) Software
 
 NOTE:  Previous version of this tool used  "UPX (Ultimate Packer for eXecutables)" to compress the
        executable.  But these days UPX compressed .exe's triger Antivirus False Positives.
-       Windows Defender and third-party antivirus suites often flag UPX-packed binariesΓÇöespecially
-       unsigned indie or legacy apps ΓÇö as suspicious (Win32/Packer.UPX or generic heuristic alerts).
+       Windows Defender and third-party antivirus suites often flag UPX-packed binaries; especially
+       unsigned indie or legacy apps  as suspicious (Win32/Packer.UPX or generic heuristic alerts).
 
        SO now this tool is distributed as an unpacked .exe in a standard .zip file.
 

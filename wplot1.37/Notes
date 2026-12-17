@@ -1,0 +1,17 @@
+
+zipfile: Previous version of this wplot used  "UPX (Ultimate Packer for eXecutables)" to compress the
+         executable.  But these days UPX compressed .exe's triger Antivirus False Positives.
+         Windows Defender and third-party antivirus suites often flag UPX-packed binariesΓÇöespecially
+         unsigned indie or legacy apps ΓÇö as suspicious (Win32/Packer.UPX or generic heuristic alerts).
+
+         SO now this tool is distributed as an unpacked .exe in a standard .zip file.
+
+Updated  decoding of color definitions using _XXXXXX syntax for specifing an HSL color.
+
+added 'font'    command.    Allow select different fonts.
+
+added 'dotszsp' command.
+    Allows dots with size ( sizecol ) to be either 's'reen space (pixels) or
+    world space ( scaled to screen ).
+
+Fixed misc bugs.
